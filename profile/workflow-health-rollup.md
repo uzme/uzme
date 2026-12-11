@@ -1,6 +1,6 @@
 # Workflow Health Rollup
 
-> Window: Dec 2, 2026 — Dec 9, 2026 (UTC).
+> Window: Dec 4, 2026 — Dec 11, 2026 (UTC).
 > Status: **PASS** — 0 meaningful failure/cancelled/timed-out run in the last 7 days.
 
 Bu rollup faqat public flagship repository’lardagi GitHub Actions runlarini o‘qiydi. Notification event filteri sabab `skipped` bo‘lgan runlar health signal hisoblanmaydi.

@@ -1,6 +1,6 @@
 # Link Health Report
 
-> Generated: 2026-12-04T16:16:34.589Z (UTC).
+> Generated: 2026-12-12T00:43:06.006Z (UTC).
 > Status: **PASS** — 119/119 links confirmed healthy; 2 remote link requires a later retry.
 
 Bu report README, `docs/` va `profile/` ichidagi Markdown havolalarini tekshiradi. Private ma’lumot, token yoki autentifikatsiya qilingan endpointlar tekshirilmaydi.
@@ -42,22 +42,22 @@ Bu report README, `docs/` va `profile/` ichidagi Markdown havolalarini tekshirad
 | `docs/PROFILE_RELIABILITY_ACTIONS.md` | [../profile/workflow-health-rollup.md](../profile/workflow-health-rollup.md) | PASS — Local file exists |
 | `docs/PROFILE_RELIABILITY_ACTIONS.md` | [../profile/monthly-engineering-snapshot.md](../profile/monthly-engineering-snapshot.md) | PASS — Local file exists |
 | `profile/automation-report.md` | [https://github.com/uzme/bahromjon-portfolio](https://github.com/uzme/bahromjon-portfolio) | PASS — HTTP 200 |
-| `profile/automation-report.md` | [https://github.com/uzme/bahromjon-portfolio/actions/runs/46493842192](https://github.com/uzme/bahromjon-portfolio/actions/runs/46493842192) | PASS — HTTP 200 |
+| `profile/automation-report.md` | [https://github.com/uzme/bahromjon-portfolio/actions/runs/47902097452](https://github.com/uzme/bahromjon-portfolio/actions/runs/47902097452) | PASS — HTTP 200 |
 | `profile/automation-report.md` | [https://github.com/uzme/developer-portfolio](https://github.com/uzme/developer-portfolio) | PASS — HTTP 200 |
-| `profile/automation-report.md` | [https://github.com/uzme/developer-portfolio/actions/runs/46495890187](https://github.com/uzme/developer-portfolio/actions/runs/46495890187) | PASS — HTTP 200 |
+| `profile/automation-report.md` | [https://github.com/uzme/developer-portfolio/actions/runs/47905261731](https://github.com/uzme/developer-portfolio/actions/runs/47905261731) | PASS — HTTP 200 |
 | `profile/engineering-dashboard.md` | [https://github.com/uzme/bahromjon-portfolio](https://github.com/uzme/bahromjon-portfolio) | PASS — HTTP 200 |
-| `profile/engineering-dashboard.md` | [https://github.com/uzme/bahromjon-portfolio/actions/runs/46493842192](https://github.com/uzme/bahromjon-portfolio/actions/runs/46493842192) | PASS — HTTP 200 |
+| `profile/engineering-dashboard.md` | [https://github.com/uzme/bahromjon-portfolio/actions/runs/47902097452](https://github.com/uzme/bahromjon-portfolio/actions/runs/47902097452) | PASS — HTTP 200 |
 | `profile/engineering-dashboard.md` | [https://github.com/uzme/developer-portfolio](https://github.com/uzme/developer-portfolio) | PASS — HTTP 200 |
-| `profile/engineering-dashboard.md` | [https://github.com/uzme/developer-portfolio/actions/runs/46495890187](https://github.com/uzme/developer-portfolio/actions/runs/46495890187) | PASS — HTTP 200 |
+| `profile/engineering-dashboard.md` | [https://github.com/uzme/developer-portfolio/actions/runs/47905261731](https://github.com/uzme/developer-portfolio/actions/runs/47905261731) | PASS — HTTP 200 |
 | `profile/engineering-dashboard.md` | [./workflow-health-rollup.md](./workflow-health-rollup.md) | PASS — Local file exists |
 | `profile/engineering-dashboard.md` | [./weekly-build-log.md](./weekly-build-log.md) | PASS — Local file exists |
 | `profile/engineering-dashboard.md` | [./link-health-report.md](./link-health-report.md) | PASS — Local file exists |
 | `profile/engineering-dashboard.md` | [./monthly-engineering-snapshot.md](./monthly-engineering-snapshot.md) | PASS — Local file exists |
 | `profile/engineering-dashboard.md` | [https://github.com/users/uzme/projects/1](https://github.com/users/uzme/projects/1) | PASS — HTTP 200 |
 | `profile/engineering-pulse.md` | [https://github.com/uzme/bahromjon-portfolio](https://github.com/uzme/bahromjon-portfolio) | PASS — HTTP 200 |
-| `profile/engineering-pulse.md` | [https://github.com/uzme/bahromjon-portfolio/actions/runs/46493842192](https://github.com/uzme/bahromjon-portfolio/actions/runs/46493842192) | PASS — HTTP 200 |
+| `profile/engineering-pulse.md` | [https://github.com/uzme/bahromjon-portfolio/actions/runs/47902097452](https://github.com/uzme/bahromjon-portfolio/actions/runs/47902097452) | PASS — HTTP 200 |
 | `profile/engineering-pulse.md` | [https://github.com/uzme/developer-portfolio](https://github.com/uzme/developer-portfolio) | PASS — HTTP 200 |
-| `profile/engineering-pulse.md` | [https://github.com/uzme/developer-portfolio/actions/runs/46495890187](https://github.com/uzme/developer-portfolio/actions/runs/46495890187) | PASS — HTTP 200 |
+| `profile/engineering-pulse.md` | [https://github.com/uzme/developer-portfolio/actions/runs/47905261731](https://github.com/uzme/developer-portfolio/actions/runs/47905261731) | PASS — HTTP 200 |
 | `profile/monthly-engineering-snapshot.md` | [https://github.com/uzme/bahromjon-portfolio](https://github.com/uzme/bahromjon-portfolio) | PASS — HTTP 200 |
 | `profile/monthly-engineering-snapshot.md` | [https://github.com/uzme/developer-portfolio](https://github.com/uzme/developer-portfolio) | PASS — HTTP 200 |
 | `profile/monthly-engineering-snapshot.md` | [./workflow-health-rollup.md](./workflow-health-rollup.md) | PASS — Local file exists |
@@ -119,12 +119,12 @@ Bu report README, `docs/` va `profile/` ichidagi Markdown havolalarini tekshirad
 | `profile/project-health-cards.md` | [https://github.com/uzme/developer-portfolio](https://github.com/uzme/developer-portfolio) | PASS — HTTP 200 |
 | `profile/release-radar.md` | [https://github.com/uzme/bahromjon-portfolio/releases/tag/v1.0.0](https://github.com/uzme/bahromjon-portfolio/releases/tag/v1.0.0) | PASS — HTTP 200 |
 | `profile/weekly-build-log.md` | [https://github.com/uzme/bahromjon-portfolio](https://github.com/uzme/bahromjon-portfolio) | PASS — HTTP 200 |
-| `profile/weekly-build-log.md` | [https://github.com/uzme/bahromjon-portfolio/actions/runs/46493842192](https://github.com/uzme/bahromjon-portfolio/actions/runs/46493842192) | PASS — HTTP 200 |
+| `profile/weekly-build-log.md` | [https://github.com/uzme/bahromjon-portfolio/actions/runs/47902097452](https://github.com/uzme/bahromjon-portfolio/actions/runs/47902097452) | PASS — HTTP 200 |
 | `profile/weekly-build-log.md` | [https://github.com/uzme/developer-portfolio](https://github.com/uzme/developer-portfolio) | PASS — HTTP 200 |
-| `profile/weekly-build-log.md` | [https://github.com/uzme/developer-portfolio/actions/runs/46495890187](https://github.com/uzme/developer-portfolio/actions/runs/46495890187) | PASS — HTTP 200 |
+| `profile/weekly-build-log.md` | [https://github.com/uzme/developer-portfolio/actions/runs/47905261731](https://github.com/uzme/developer-portfolio/actions/runs/47905261731) | PASS — HTTP 200 |
 | `profile/weekly-build-log.md` | [https://github.com/users/uzme/projects/1](https://github.com/users/uzme/projects/1) | PASS — HTTP 200 |
 | `profile/weekly-highlight.md` | [./engineering-pulse.md](./engineering-pulse.md) | PASS — Local file exists |
 | `profile/workflow-health-rollup.md` | [https://github.com/uzme/bahromjon-portfolio](https://github.com/uzme/bahromjon-portfolio) | PASS — HTTP 200 |
-| `profile/workflow-health-rollup.md` | [https://github.com/uzme/bahromjon-portfolio/actions/runs/46493842192](https://github.com/uzme/bahromjon-portfolio/actions/runs/46493842192) | PASS — HTTP 200 |
+| `profile/workflow-health-rollup.md` | [https://github.com/uzme/bahromjon-portfolio/actions/runs/47902097452](https://github.com/uzme/bahromjon-portfolio/actions/runs/47902097452) | PASS — HTTP 200 |
 | `profile/workflow-health-rollup.md` | [https://github.com/uzme/developer-portfolio](https://github.com/uzme/developer-portfolio) | PASS — HTTP 200 |
-| `profile/workflow-health-rollup.md` | [https://github.com/uzme/developer-portfolio/actions/runs/46495890187](https://github.com/uzme/developer-portfolio/actions/runs/46495890187) | PASS — HTTP 200 |
+| `profile/workflow-health-rollup.md` | [https://github.com/uzme/developer-portfolio/actions/runs/47905261731](https://github.com/uzme/developer-portfolio/actions/runs/47905261731) | PASS — HTTP 200 |

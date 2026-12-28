@@ -1,7 +1,7 @@
 # Weekly Build Log
 
-> Reporting window: Dec 14, 2026 — Dec 21, 2026 (UTC).
-> Generated: 2026-12-21T18:13:01.390Z.
+> Reporting window: Dec 21, 2026 — Dec 28, 2026 (UTC).
+> Generated: 2026-12-28T19:26:48.279Z.
 
 Bu jurnal faqat public flagship repository’lardagi real merge, release va workflow holatlaridan avtomatik yaratiladi. Private loyiha ma’lumotlari, tokenlar va secretlar kiritilmaydi.
 
@@ -13,8 +13,8 @@ Bu jurnal faqat public flagship repository’lardagi real merge, release va work
 
 | Repository | So‘nggi workflow | Holat |
 |---|---|---|
-| [Bahromjon Portfolio](https://github.com/uzme/bahromjon-portfolio) | [Repository Health Monitoring](https://github.com/uzme/bahromjon-portfolio/actions/runs/50834389710) | PASS — success |
-| [Developer Portfolio](https://github.com/uzme/developer-portfolio) | [Repository Health Monitoring](https://github.com/uzme/developer-portfolio/actions/runs/50838185080) | PASS — success |
+| [Bahromjon Portfolio](https://github.com/uzme/bahromjon-portfolio) | [Repository Health Monitoring](https://github.com/uzme/bahromjon-portfolio/actions/runs/52339885054) | PASS — success |
+| [Developer Portfolio](https://github.com/uzme/developer-portfolio) | [Repository Health Monitoring](https://github.com/uzme/developer-portfolio/actions/runs/52342177044) | ATTENTION — failure |
 
 ## Next product direction
 

@@ -19,6 +19,6 @@
 - [x] Documentation
 - [ ] Release signal
 - [x] Monitoring
-- So‘nggi workflow: **PASS**
+- So‘nggi workflow: **ATTENTION**
 - Ochiq PR: **0** · Dependabot PR: **0**
 

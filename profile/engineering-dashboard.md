@@ -1,6 +1,6 @@
 # Engineering Dashboard
 
-> Oxirgi yangilanish: 2026-12-27T15:20:43.265Z (UTC).
+> Oxirgi yangilanish: 2026-12-28T19:00:56.335Z (UTC).
 
 Bu dashboard faqat public flagship repository’larning real GitHub signalidan yaratiladi. Private loyiha tafsilotlari, tokenlar va secretlar ko‘rsatilmaydi.
 
@@ -8,14 +8,14 @@ Bu dashboard faqat public flagship repository’larning real GitHub signalidan y
 
 | Repository | So‘nggi workflow | Holat | Ochiq PR | Dependabot PR |
 |---|---|---|---:|---:|
-| [bahromjon-portfolio](https://github.com/uzme/bahromjon-portfolio) | [Repository Health Monitoring](https://github.com/uzme/bahromjon-portfolio/actions/runs/50834389710) | PASS — success | 9 | 9 |
-| [developer-portfolio](https://github.com/uzme/developer-portfolio) | [Repository Health Monitoring](https://github.com/uzme/developer-portfolio/actions/runs/50838185080) | PASS — success | 0 | 0 |
+| [bahromjon-portfolio](https://github.com/uzme/bahromjon-portfolio) | [Repository Health Monitoring](https://github.com/uzme/bahromjon-portfolio/actions/runs/52339885054) | PASS — success | 9 | 9 |
+| [developer-portfolio](https://github.com/uzme/developer-portfolio) | [Repository Health Monitoring](https://github.com/uzme/developer-portfolio/actions/runs/52342177044) | CHECK — failure | 0 | 0 |
 
 ## Delivery evidence
 
 - Recent public merges since the prior dashboard update: **0**.
 - Recent public releases since the prior dashboard update: **0**.
-- Workflow attention in the last 7 days: **0**. [Detailed rollup](./workflow-health-rollup.md).
+- Workflow attention in the last 7 days: **1**. [Detailed rollup](./workflow-health-rollup.md).
 - Weekly delivery history: [Weekly Build Log](./weekly-build-log.md).
 - Link reliability: [Link Health Report](./link-health-report.md).
 - Monthly delivery history: [Monthly Engineering Snapshot](./monthly-engineering-snapshot.md).

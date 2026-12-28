@@ -1,7 +1,7 @@
 # Workflow Health Rollup
 
-> Window: Dec 20, 2026 — Dec 27, 2026 (UTC).
-> Status: **PASS** — 0 meaningful failure/cancelled/timed-out run in the last 7 days.
+> Window: Dec 21, 2026 — Dec 28, 2026 (UTC).
+> Status: **ATTENTION** — 1 meaningful failure/cancelled/timed-out run in the last 7 days.
 
 Bu rollup faqat public flagship repository’lardagi GitHub Actions runlarini o‘qiydi. Notification event filteri sabab `skipped` bo‘lgan runlar health signal hisoblanmaydi.
 
@@ -11,9 +11,9 @@ Joriy health jadvali har repository’ning eng so‘nggi mazmunli workflow holat
 
 | Repository | Latest meaningful workflow | Current status | Recent attention |
 |---|---|---|---:|
-| [Bahromjon Portfolio](https://github.com/uzme/bahromjon-portfolio) | [Repository Health Monitoring](https://github.com/uzme/bahromjon-portfolio/actions/runs/50834389710) | PASS | 0 |
-| [Developer Portfolio](https://github.com/uzme/developer-portfolio) | [Repository Health Monitoring](https://github.com/uzme/developer-portfolio/actions/runs/50838185080) | PASS | 0 |
+| [Bahromjon Portfolio](https://github.com/uzme/bahromjon-portfolio) | [Repository Health Monitoring](https://github.com/uzme/bahromjon-portfolio/actions/runs/52339885054) | PASS | 0 |
+| [Developer Portfolio](https://github.com/uzme/developer-portfolio) | [Repository Health Monitoring](https://github.com/uzme/developer-portfolio/actions/runs/52342177044) | failure | 1 |
 
 ## Attention detail
 
-- So‘nggi 7 kunda meaningful workflow failure, cancelled yoki timed-out run qayd etilmadi.
+- **Developer Portfolio** · [Repository Health Monitoring](https://github.com/uzme/developer-portfolio/actions/runs/52342177044) · failure · Dec 28, 2026

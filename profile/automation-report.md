@@ -1,6 +1,6 @@
 # GitHub Automation Report
 
-> Oxirgi avtomatik yangilanish: 2026-12-28T19:00:56.335Z (UTC).
+> Oxirgi avtomatik yangilanish: 2026-12-29T16:32:00.539Z (UTC).
 
 Bu fayl GitHub Actions orqali har kuni yangilanadi. Unda faqat public loyiha holati jamlanadi; tokenlar, secretlar yoki shaxsiy ma’lumotlar yozilmaydi.
 
@@ -11,7 +11,7 @@ Bu fayl GitHub Actions orqali har kuni yangilanadi. Unda faqat public loyiha hol
 | Followers | 3 | o‘zgarmadi |
 | Flagship repository starlari | 0 | o‘zgarmadi |
 | Ochiq Dependabot update PR’lari | 9 | o‘zgarmadi |
-| So‘nggi 7 kundagi workflow attention | 1 | real-time public signal |
+| So‘nggi 7 kundagi workflow attention | 0 | real-time public signal |
 
 ## Flagship repository holati
 

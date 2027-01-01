@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T05:40:50.983Z",
+  "generatedAt": "2027-01-01T16:34:43.849Z",
   "period": "2026-12",
   "start": "2026-12-01T00:00:00.000Z",
-  "end": "2026-12-02T05:40:50.983Z",
+  "end": "2027-01-01T00:00:00.000Z",
   "totals": {
     "mergedPulls": 0,
     "releases": 0,
-    "successfulRuns": 0,
-    "attentionRuns": 0
+    "successfulRuns": 76,
+    "attentionRuns": 1
   }
 }
